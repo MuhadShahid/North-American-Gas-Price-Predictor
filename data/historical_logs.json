@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-18",
-    "actual": 4.4687,
-    "forecast_7d": 4.687,
-    "fuel_type": "Regular"
-  },
-  {
     "date": "2026-09-19",
     "actual": 4.4759,
     "forecast_7d": 4.805,
@@ -537,6 +531,12 @@
     "date": "2026-12-18",
     "actual": 3.3662,
     "forecast_7d": 3.426,
+    "fuel_type": "Regular"
+  },
+  {
+    "date": "2026-12-19",
+    "actual": 3.3597,
+    "forecast_7d": 3.372,
     "fuel_type": "Regular"
   }
 ]
